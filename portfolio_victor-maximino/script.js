@@ -27,15 +27,19 @@ const CASE_STUDIES = {
         externalUrl: "https://lnkd.in/p/dFJHtGp6"
     },
     alteryx: {
-        badge: "ETL & Preparação",
+        badge: "Automação & Dados",
         title: "Fluxos de Tratamento e Transformação de Dados",
         summary: "Workflows desenvolvidos no Alteryx Designer para limpeza, transformação, cruzamento e organização de datasets.",
         features: [
-            "Padronização de campos e regras de qualidade de dados.",
-            "Consultas e validações integradas com SQL.",
-            "Entrega de bases estruturadas para consumo analítico."
+            "Seleção de empresa e base de contratos.",
+            "Automação das interações com o SINED.",
+            "Monitoramento visual das respostas do sistema.",
+            "Identificação e registro de erros.",
+            "Captura de screenshots como evidências.",
+            "Geração de relatório Excel com contratos processados e ocorrências."
+
         ],
-        stack: "Alteryx Designer e SQL.",
+        stack: "Python | PyAutoGUI | OpenCV | Pandas | OpenPyXL | Tkinter .",
         externalUrl: null
     }
 };
